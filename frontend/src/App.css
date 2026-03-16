@@ -1,0 +1,97 @@
+body, html, #root {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #000000;
+    color: white;
+}
+
+.App {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+.page {
+    background: #1a1a1a;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.8);
+    width: 450px;
+    text-align: center;
+    border: 2px solid #0066ff;
+}
+
+.page h1, .page h2 {
+    color: #0066ff;
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin: 15px 0;
+}
+
+.form-group {
+    flex: 1;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    color: #4da6ff;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.options-hint {
+    font-size: 11px;
+    color: #999999;
+    margin-top: 3px;
+    font-style: italic;
+}
+
+.page input, .page select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #0066ff;
+    background: #2d2d2d;
+    color: white;
+    font-size: 14px;
+}
+
+.page input::placeholder {
+    color: #cccccc;
+}
+
+.page button {
+    width: 100%;
+    padding: 15px;
+    background-color: #0066ff;
+    color: white;
+    font-size: 18px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.page button:hover {
+    background-color: #0052cc;
+}
+
+.result-box {
+    font-size: 40px;
+    font-weight: bold;
+    color: #0066ff;
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 15px;
+    margin: 20px 0;
+    border: 2px solid #0066ff;
+}
